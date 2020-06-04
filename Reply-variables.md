@@ -1,6 +1,6 @@
 The supported list of reply variables:
-* **{first_name}** - name of the recipient (Linkedin,Facebook,Gmail)
-* **{full_name}** - full name of the recipient (Linkedin,Facebook,Gmail)
+* **{first_name}** - name of the recipient (Linkedin,Facebook,Gmail);
+* **{full_name}** - full name of the recipient (Linkedin,Facebook,Gmail);
 
 ## Example
 ### Reply
